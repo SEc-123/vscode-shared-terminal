@@ -1,0 +1,4 @@
+# Preserve the precise release bytes, including Python, JS and PowerShell sources.
+* -text
+*.zip binary
+*.vsix binary
