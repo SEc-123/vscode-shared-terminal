@@ -1,0 +1,10 @@
+# Keep local setup and generated material outside future source commits.
+runtime.json
+.mcp.json
+.vscode/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+dist/
