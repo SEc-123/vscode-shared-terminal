@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "consolePilotLive": {
+      "type": "stdio",
+      "command": "REPLACE_WITH_ABSOLUTE_PATH_TO_PYTHON_EXE",
+      "args": [
+        "-I",
+        "-B",
+        "-u",
+        "REPLACE_WITH_ABSOLUTE_PATH_TO_KIT/tools/foreground_mcp.py"
+      ],
+      "tools": [
+        "request_console_live"
+      ]
+    }
+  }
+}

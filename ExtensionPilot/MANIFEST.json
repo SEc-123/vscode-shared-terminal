@@ -1,0 +1,124 @@
+{
+  "product": "Console Pilot Live",
+  "route": "ExtensionPilot",
+  "version": "0.6.0",
+  "candidate": "rc1",
+  "status": "Partial validation. Review before use.",
+  "skill": "skills/extensionpilot-live/SKILL.md",
+  "tool": "runConsoleLive",
+  "setup": "INSTALL.md",
+  "rebuild": "BUILD-AND-TEST.md",
+  "scope": "Every payload file except this manifest, relative to the route folder. SHA-256 of raw bytes.",
+  "files": [
+    {
+      "path": "BUILD-AND-TEST.md",
+      "bytes": 6412,
+      "sha256": "5dd432b26748405087b4fbd533b1c42b4b801e2daf4561405bcea8ef4835a937"
+    },
+    {
+      "path": "Console-Pilot-0.6/ExtensionPilot/README.md",
+      "bytes": 255,
+      "sha256": "0bd55600201a173c085a03872f599ed9c8856b2d02f7cc88c365409514a24ce2"
+    },
+    {
+      "path": "Console-Pilot-0.6/Start-ConsolePilot.ps1",
+      "bytes": 2125,
+      "sha256": "5b8c2091e7b1af4538e58d366144f099a1161b791777ebbccbf98043e6961ed9"
+    },
+    {
+      "path": "Console-Pilot-0.6/conpty.py",
+      "bytes": 12669,
+      "sha256": "008234df2aaa5cbf88d2c9c58cc485ec62d343ccb1bbc0a7e58d4f8571828722"
+    },
+    {
+      "path": "Console-Pilot-0.6/console_pilot.py",
+      "bytes": 8180,
+      "sha256": "16cc22f6133ba0038e9f5f392136c495aebbebd0c64f5f9449a89793f03e3db2"
+    },
+    {
+      "path": "Console-Pilot-0.6/console_server.py",
+      "bytes": 8776,
+      "sha256": "2dcd939c1aa69e9e8eb813bb8c69ddabbe0c0451a226f10022a4011f18817668"
+    },
+    {
+      "path": "Console-Pilot-0.6/extension/extension.js",
+      "bytes": 1445,
+      "sha256": "beaf1a6ad295e6e9f89d5effeabe95b201f9a3f63c1363f8eab6bb95e5d17ffb"
+    },
+    {
+      "path": "Console-Pilot-0.6/extension/foreground.js",
+      "bytes": 17637,
+      "sha256": "37a08498701addd9d24accdd74077653024b997b1b2fc787fafa61dbcf875838"
+    },
+    {
+      "path": "Console-Pilot-0.6/extension/package.json",
+      "bytes": 6934,
+      "sha256": "a0730e8e979a3d087763b09a0c00885c85c43a10297ebd4a342fc7dce2562a76"
+    },
+    {
+      "path": "Console-Pilot-0.6/manual.py",
+      "bytes": 8823,
+      "sha256": "0e9cf2c21d25fac66a939a5d94d0ec7761cb017891d086d519868cd8da282242"
+    },
+    {
+      "path": "Console-Pilot-0.6/runtime.example.json",
+      "bytes": 59,
+      "sha256": "2f27a5cc73b556dd9cee1342ad2e5cab668b35b34f4e3eb1bfa89f07df7204a9"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_client.py",
+      "bytes": 739,
+      "sha256": "bc5000c715d3394cac8f97923c132ed6c82c067d5c6c2516cf0f6403c53279d8"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_ipc.py",
+      "bytes": 12208,
+      "sha256": "e10128bcaae92339c777a38063f56745c05551bc5f852e8582fe79db54fd830b"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_link.py",
+      "bytes": 9197,
+      "sha256": "b0e0ea70c0dc5c917e8a6c58cf230d6699d7d696d6dc9d2f0b8babf5d3b66356"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_mcp.py",
+      "bytes": 12944,
+      "sha256": "d3b5133cb2a81f6c11f69f352879a04fe1dc54ac6d5657116dad2263fb901b4d"
+    },
+    {
+      "path": "Console-Pilot-0.6/view.py",
+      "bytes": 12186,
+      "sha256": "425897c0928b379fd7c0c7058482ec6c2bdb23814aadb6872d94013229fc5d91"
+    },
+    {
+      "path": "INSTALL.md",
+      "bytes": 6446,
+      "sha256": "4966251ddd012c8dc3b6b02d11f6f00dda9f73d1399854fc60d68e15261263a1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1915,
+      "sha256": "bb67dda40b09784a86bbcdd86d398aef74a9044abcb2ff49d40ce8a0c1daf90d"
+    },
+    {
+      "path": "build.py",
+      "bytes": 5539,
+      "sha256": "c7df8b3e49fd16abb359db7f6c87d140bcda40d7fb893af8ab8f9e55218fde84"
+    },
+    {
+      "path": "build_vsix.py",
+      "bytes": 7047,
+      "sha256": "e0ee94e124de570c18b1ecd270d05a49fdac96dc31e771c8bddad4b93125cbe6"
+    },
+    {
+      "path": "console-pilot-live-0.6.0.vsix",
+      "bytes": 65170,
+      "sha256": "2e167015a2dc0f1d63609619f12afc4a675df76c0209203330908b34838aa3a7"
+    },
+    {
+      "path": "skills/extensionpilot-live/SKILL.md",
+      "bytes": 15063,
+      "sha256": "68e7801eacf6b16f94158878f23185ab213a0bb695ccd59d8bdc9948743e3f83"
+    }
+  ]
+}

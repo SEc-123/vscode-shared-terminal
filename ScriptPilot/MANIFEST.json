@@ -1,0 +1,94 @@
+{
+  "product": "Console Pilot Live",
+  "route": "ScriptPilot",
+  "version": "0.6.0",
+  "candidate": "rc1",
+  "status": "Partial validation. Review before use.",
+  "skill": "skills/scriptpilot-live/SKILL.md",
+  "tool": "request_console_live",
+  "setup": "INSTALL.md",
+  "rebuild": "BUILD-AND-TEST.md",
+  "scope": "Every payload file except this manifest, relative to the route folder. SHA-256 of raw bytes.",
+  "files": [
+    {
+      "path": "BUILD-AND-TEST.md",
+      "bytes": 5644,
+      "sha256": "0993b17e9aa57398fa8cda79f459fe03fb29d9d4fe7d6fd314392b9957c67933"
+    },
+    {
+      "path": "Console-Pilot-0.6/ScriptPilot/mcp.example.json",
+      "bytes": 333,
+      "sha256": "f3e797ff8c126556f38c3d22b8acb0b6868a1a6098a27204a8ca25a22c985e2d"
+    },
+    {
+      "path": "Console-Pilot-0.6/Start-ConsolePilot.ps1",
+      "bytes": 2125,
+      "sha256": "5b8c2091e7b1af4538e58d366144f099a1161b791777ebbccbf98043e6961ed9"
+    },
+    {
+      "path": "Console-Pilot-0.6/conpty.py",
+      "bytes": 12669,
+      "sha256": "008234df2aaa5cbf88d2c9c58cc485ec62d343ccb1bbc0a7e58d4f8571828722"
+    },
+    {
+      "path": "Console-Pilot-0.6/console_pilot.py",
+      "bytes": 8180,
+      "sha256": "16cc22f6133ba0038e9f5f392136c495aebbebd0c64f5f9449a89793f03e3db2"
+    },
+    {
+      "path": "Console-Pilot-0.6/console_server.py",
+      "bytes": 8776,
+      "sha256": "2dcd939c1aa69e9e8eb813bb8c69ddabbe0c0451a226f10022a4011f18817668"
+    },
+    {
+      "path": "Console-Pilot-0.6/manual.py",
+      "bytes": 8823,
+      "sha256": "0e9cf2c21d25fac66a939a5d94d0ec7761cb017891d086d519868cd8da282242"
+    },
+    {
+      "path": "Console-Pilot-0.6/runtime.example.json",
+      "bytes": 59,
+      "sha256": "2f27a5cc73b556dd9cee1342ad2e5cab668b35b34f4e3eb1bfa89f07df7204a9"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_ipc.py",
+      "bytes": 12208,
+      "sha256": "e10128bcaae92339c777a38063f56745c05551bc5f852e8582fe79db54fd830b"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_link.py",
+      "bytes": 9197,
+      "sha256": "b0e0ea70c0dc5c917e8a6c58cf230d6699d7d696d6dc9d2f0b8babf5d3b66356"
+    },
+    {
+      "path": "Console-Pilot-0.6/tools/foreground_mcp.py",
+      "bytes": 12944,
+      "sha256": "d3b5133cb2a81f6c11f69f352879a04fe1dc54ac6d5657116dad2263fb901b4d"
+    },
+    {
+      "path": "Console-Pilot-0.6/view.py",
+      "bytes": 12186,
+      "sha256": "425897c0928b379fd7c0c7058482ec6c2bdb23814aadb6872d94013229fc5d91"
+    },
+    {
+      "path": "INSTALL.md",
+      "bytes": 6192,
+      "sha256": "9a0196453e546873b291faa324189d9b764262fc59ceb78ed5387372aef70d40"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1829,
+      "sha256": "e66f962cbae770760ef04fbad31e9ff1daf63394cc618de2ff738f13a65f5d20"
+    },
+    {
+      "path": "build.py",
+      "bytes": 5280,
+      "sha256": "7f7b60b328b6ae76c9dd59b70b4f50d04d7ddf7a7433f6bc36f6a6c7cae6856c"
+    },
+    {
+      "path": "skills/scriptpilot-live/SKILL.md",
+      "bytes": 14806,
+      "sha256": "dfaf43ef9ce302820d1542ba27ea4ce2945bba9d27169120e4e46db87fb6c0d1"
+    }
+  ]
+}
