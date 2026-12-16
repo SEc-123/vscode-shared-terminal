@@ -2,7 +2,7 @@
   "product": "Console Pilot Live",
   "route": "ExtensionPilot",
   "version": "0.6.0",
-  "candidate": "rc1",
+  "candidate": "rc3",
   "status": "Partial validation. Review before use.",
   "skill": "skills/extensionpilot-live/SKILL.md",
   "tool": "runConsoleLive",
@@ -12,8 +12,8 @@
   "files": [
     {
       "path": "BUILD-AND-TEST.md",
-      "bytes": 6412,
-      "sha256": "5dd432b26748405087b4fbd533b1c42b4b801e2daf4561405bcea8ef4835a937"
+      "bytes": 6953,
+      "sha256": "40cf601fb58eedd86494745c21243492c15470bb33ae7ad6eeed82bb5049daf3"
     },
     {
       "path": "Console-Pilot-0.6/ExtensionPilot/README.md",
@@ -22,8 +22,8 @@
     },
     {
       "path": "Console-Pilot-0.6/Start-ConsolePilot.ps1",
-      "bytes": 2125,
-      "sha256": "5b8c2091e7b1af4538e58d366144f099a1161b791777ebbccbf98043e6961ed9"
+      "bytes": 3564,
+      "sha256": "0b999127f209b3c7f63c2886e38bfe54d4dc32e467c54e84da56232389c7b119"
     },
     {
       "path": "Console-Pilot-0.6/conpty.py",
@@ -92,18 +92,18 @@
     },
     {
       "path": "INSTALL.md",
-      "bytes": 6446,
-      "sha256": "4966251ddd012c8dc3b6b02d11f6f00dda9f73d1399854fc60d68e15261263a1"
+      "bytes": 7359,
+      "sha256": "e6fc259eb80571f3dfb0aff308c1d74b64808620caaf152116f44dc7f81d3502"
     },
     {
       "path": "README.md",
-      "bytes": 1915,
-      "sha256": "bb67dda40b09784a86bbcdd86d398aef74a9044abcb2ff49d40ce8a0c1daf90d"
+      "bytes": 1962,
+      "sha256": "b2a564cedc9f170abb7204bd803215279c2367a395e4e96e08c78f0e8345e390"
     },
     {
       "path": "build.py",
       "bytes": 5539,
-      "sha256": "c7df8b3e49fd16abb359db7f6c87d140bcda40d7fb893af8ab8f9e55218fde84"
+      "sha256": "710942f9c790283e43dc5038481aa0f136c70558254a3e63409455677269a463"
     },
     {
       "path": "build_vsix.py",
@@ -117,8 +117,8 @@
     },
     {
       "path": "skills/extensionpilot-live/SKILL.md",
-      "bytes": 15063,
-      "sha256": "68e7801eacf6b16f94158878f23185ab213a0bb695ccd59d8bdc9948743e3f83"
+      "bytes": 15284,
+      "sha256": "87a6ae04d5268ce5445e7762bf0731b7e9452ad9e2fcb8b11655f2c87bb7ce8a"
     }
   ]
 }

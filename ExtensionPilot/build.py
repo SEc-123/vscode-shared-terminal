@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parent
 ROUTE = "ExtensionPilot"
 VERSION = "0.6.0"
-CANDIDATE = "rc1"
+CANDIDATE = "rc3"
 KIT = "Console-Pilot-0.6/"
 SKILL = "skills/extensionpilot-live/SKILL.md"
 ARCHIVE = f"{ROUTE}-{VERSION}-{CANDIDATE}.zip"

@@ -9,24 +9,25 @@ description: "Use when the person requests ExtensionPilot for Console Pilot Live
 
 **Person** — Keep the tab visible and attended. Live sharing allows tools to send arbitrary input with your user privileges and return output to Copilot. Console Pilot does no further per-action review. Other local software can pose a risk. Use a dedicated, clean session. Keep private information out, including command history and credentials. Review any host prompts yourself. **Q** stops sharing. **H** stops sharing and takes over.
 
+**Language mode** — RC3 accepts both `ConstrainedLanguage` and `FullLanguage` in the launcher. The default shared PowerShell child uses `ConstrainedLanguage`. A separate agent terminal's mode cannot establish the child's mode. Treat `ConstrainedLanguage` as expected. Observe all policy decisions and stop on actual errors or refusals.
+
 ## Prepare the route · person only
 
-1. Use local Windows desktop VS Code 1.110+ with Agent Skills, authorized Copilot and permitted extension tools. You need Windows ConPTY, an interactive tab with real console handles, Windows PowerShell 5.1 or PowerShell 7 in FullLanguage mode, permission to run the scripts and approved CPython 3.11+ (standard library). No Codex or Playwright dependency.
-2. Use one reviewed `Console-Pilot-0.6` kit on a local drive. In its `runtime.json`, set `python` to the full local path of the approved `python.exe`. For a new kit save a copy of `runtime.example.json` as `runtime.json` first. Use forward slashes in JSON. Use the same Python executable, kit, Windows user, logon and session at both ends. One client can pair per share.
-3. If policy permits, use **Extensions → … → Install from VSIX…** with the unsigned local `console-pilot-live-0.6.0.vsix`. In **File → Open Folder** choose the kit's **ExtensionPilot** directory. Use a reviewed trusted local workspace. No MCP server setup required.
-4. Check **Connect Live** in the status bar. On first connection select this kit's reviewed `runtime.json`. The extension remembers its path and a digest. For changed paths, configuration or Python, disconnect and use **Console Pilot Live: Reconfigure Runtime**. Hover over the status for errors. Remote or virtual workspaces, restrictions on trust, agent tools, MCP access or sandbox policy can block use. Stop if blocked.
+1. Use local Windows desktop VS Code 1.110+ with Agent Skills, authorized Copilot and permitted extension tools. You need Windows ConPTY, an interactive tab with real console handles, Windows PowerShell 5.1 or PowerShell 7, permission to run the scripts and approved CPython 3.11+ (standard library). No Codex or Playwright dependency.
+2. Use the reviewed RC3 `Console-Pilot-0.6` kit and its matching skill. Keep the kit on a local drive. In its `runtime.json`, set `python` to the full local path of the approved `python.exe`. For a new kit save a copy of `runtime.example.json` as `runtime.json` first. Use forward slashes in JSON. Use the same Python executable, kit, Windows user, logon and session at both ends. One client can pair per share.
+3. If needed and permitted, use **Extensions → … → Install from VSIX…** with the unsigned local `console-pilot-live-0.6.0.vsix`. In **File → Open Folder** choose the kit's **ExtensionPilot** directory. Use a reviewed trusted local workspace. No MCP server setup required.
+4. Check **Connect Live** in the status bar. On first connection select this kit's reviewed `runtime.json`. The extension remembers its path and a digest. When upgrading to RC3, keep the matching 0.6.0 VSIX. For a new kit, changed paths, configuration or Python, disconnect and use **Console Pilot Live: Reconfigure Runtime** to select the new `runtime.json` first. Hover over the status for errors. Remote or virtual workspaces, restrictions on trust, agent tools, MCP access or sandbox policy can block use. Stop if blocked.
+5. In an idle PowerShell tab in the kit's **ExtensionPilot** folder, record the parent `$PID` and directory. Run this yourself for either PowerShell version.
 
-In an idle PowerShell tab in the kit's **ExtensionPilot** folder, record the parent `$PID` and directory. Run this yourself for a Windows PowerShell 5.1 parent and child.
+   ```powershell
+   ..\Start-ConsolePilot.ps1
+   ```
 
-```powershell
-..\Start-ConsolePilot.ps1 -Program "$PSHOME\powershell.exe" -ProgramArgs @('-NoLogo','-NoProfile')
-```
-
-For a PowerShell 7 parent use `$PSHOME\pwsh.exe` instead. The parent waits. A **new nested ConPTY** child inherits the launch directory and process environment. Parent variables, functions and aliases stay in the parent. Existing programs cannot be adopted. Copilot and manual control use the same child in the visible tab.
+The parent waits with its mode unchanged. The **new nested ConPTY** child uses the same PowerShell installation. It inherits the launch directory and process environment. Parent variables, functions and aliases stay in the parent. Existing programs cannot be adopted. Copilot and manual control use the same child in the visible tab.
 
 ## Connect and identify the child
 
-1. **Person** — At **OFF**, verify the three different PIDs. Press **V** for the local view. Confirm a clean, idle child prompt with no partial line. Use single menu keys without Enter.
+1. **Person** — At startup, check `Launcher LanguageMode` and wait for `Child LanguageMode: ConstrainedLanguage`. At **OFF**, verify the three different PIDs. Press **V** for the local view. Confirm a clean, idle child prompt with no partial line. Use single menu keys without Enter.
 2. **Person** — Press **E**. With that terminal selected, click **Connect Live** within 120 seconds. Confirm **Live child PID … | Stop**. In a local Copilot chat select `/extensionpilot-live` and request the intended task. For an identity check ask “I connected with E. Use only #runConsoleLive, inspect screen and report the three PIDs. No writes.”
 3. **Copilot** — After the person confirms connection, first call `{"action":"screen"}`. There is no public `attach` action. The extension handles pairing and verifies terminal membership. Its terminal API PID can differ from PowerShell's PID.
 4. **Together** — Confirm **LIVE** and match `shell` (original PowerShell), `worker` (Python relay) and `child` (nested program) to the tab. Keep these PIDs stable. The connection supplies identity. Never add PID fields or pass pairing data.
@@ -99,6 +100,6 @@ Inspect `{"action":"screen"}`. At a clean prompt send `{"action":"input","text":
 - **Copilot** — Stop immediately on handover. Resume only when the person deliberately presses **E** again, clicks **Connect Live** and asks to resume. Recheck identity and establish the prompt again. Never replay previous input. Only pairing has a two-minute window. There is no active 30-minute or eight-command cap. Individual requests can still time out. Remind the person to stop at the end. Already submitted work may continue.
 - **Person** — To finish at an idle nested PowerShell prompt, take manual control and type `exit`. Verify the original parent PID and directory.
 
-## Validation scope
+## Optional browser work
 
-On one Windows cloud VM, the operator reported real Copilot with ExtensionPilot 0.6 and pwsh 7.2.2. They confirmed the same child and state, Read-Host, a 650-character literal match, and a GitHub UI search for playwright followed by a result click through the shared terminal. This was a partial test. The exact skill revision used in chat was not established. Offline tests on Windows PowerShell 5.1 and PowerShell 7.2.2 used real nested pseudoconsoles and simulated clients. Verify your own host, permissions, application and takeover behavior in a fresh synthetic session. Never infer blanket authorization or compatibility.
+For a requested browser task, use only the approved environment and an installed Playwright package and browser. Run the agreed command through the same shared child. Read the actual test result and exit status, then verify the prompt and child PID. Never infer success from an input receipt. Stop on policy denial, missing tools or uncertainty.
